@@ -1,0 +1,1 @@
+![](https://ditronix.net/wp-content/uploads/2022/04/CWX-1-SDK-2204-106-Schematic.png)
