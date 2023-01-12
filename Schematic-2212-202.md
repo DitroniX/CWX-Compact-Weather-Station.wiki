@@ -1,0 +1,1 @@
+![](https://ditronix.net/wp-content/uploads/2023/01/CWX-2%20ESP8266%20BME280%20Board%202212-202%20Schematic.png)
