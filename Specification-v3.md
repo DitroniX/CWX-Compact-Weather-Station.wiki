@@ -62,7 +62,7 @@ Tags: BME280, ESP32C3, SFH2440, Home Automation, Humidity, IoT, Light, Pressure,
 
 ## **Further Information**
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
 **Repository Folders**
 
