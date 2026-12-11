@@ -11,7 +11,7 @@ This <a href="https://ditronix.net/download/bme280-pressure-humidity-temperature
 </ul>
 &nbsp;
 
-<img class="aligncenter wp-image-1995" src="https://ditronix.net/wp-content/uploads/2022/04/BME280-PCB-Top.jpg" alt="" width="300" height="246" /><img class="aligncenter wp-image-1997" src="https://ditronix.net/wp-content/uploads/2022/04/BME280-PCB-Bottom.jpg" alt="" width="300" height="251" />
+
 
 &nbsp;
 
@@ -21,7 +21,7 @@ These modules may be supplied configured as either 5V or 3V3, as shown in the be
 
 &nbsp;
 
-<img class="aligncenter size-large wp-image-1996" src="https://ditronix.net/wp-content/uploads/2022/04/BME280-Schematic-1024x803.jpg" alt="" width="760" height="596" />
+
 
 &nbsp;
 
@@ -56,7 +56,7 @@ This involves carefully removing the 3pin LDO device and shorting pins as shown,
 
 &nbsp;
 
-<img class="aligncenter size-large wp-image-2002" src="https://ditronix.net/wp-content/uploads/2022/04/BME280-Regulator-Removal-1024x455.jpg" alt="" width="760" height="338" />
+
 
 &nbsp;
 

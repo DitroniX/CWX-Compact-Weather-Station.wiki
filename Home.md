@@ -1,11 +1,32 @@
-Welcome to the **CWX Compact Weather Station** wiki!
+# CWX Compact Weather Station
 
-**New CWX 3 - Compact Weather Station**
+CWX is a compact environmental sensing board for workshops, greenhouses and connected projects. The current CWX3 uses an ESP32-C3 with a BME280 for temperature, humidity and pressure, and an SFH2440 ambient-light sensor.
 
-![New CWX 3 - Compact Weather Station](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Datasheets%20and%20Information/CWX3%20ESP32C3-1%20SDK%20Board.jpg)
+![CWX3 compact weather station board](https://raw.githubusercontent.com/DitroniX/CWX-Compact-Weather-Station/main/Datasheets%20and%20Information/CWX3%20ESP32C3-1%20SDK%20Board.jpg)
 
-![CWX 3 - Compact Weather Station Kit](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Datasheets%20and%20Information/CWX3%20ESP32C3-1%20SDK%20Kit.jpg)
+[CWX product brochure](https://ditronix.github.io/projects/cwx/brochure/) · [Repository and firmware](https://github.com/DitroniX/CWX-Compact-Weather-Station/tree/main/Code) · [DitroniX Shop](https://ditronix.net/products/cwx)
 
-These GitHub Wiki pages are work-in-progress, as they are being migrated from our current [ditronix.net/wiki](https://ditronix.net//wiki) pages.
+## Start here
 
-Dave Williams October 2024
+1. Identify your board revision. See the [[CWX3 specification|Specification-v3]], [[CWX2 specification|Specification-v2]] or [[CWX1 specification|Specification-v1]].
+2. For CWX3, check the [[ESP32-C3 pin mapping|CWX3-ESP32‐C3-Pin-Mapping]] and the schematic for your revision before connecting accessories.
+3. Start with the [[basic sensor test|Basic-v1-Bring-Up-Test-Code]]. Confirm readings locally before setting up telemetry. Check the example against your board revision.
+
+## Firmware examples
+
+| Example | Purpose |
+| --- | --- |
+| [[Basic sensor test|Basic-v1-Bring-Up-Test-Code]] | Read sensors during bring-up. |
+| [[MQTT example|Basic-v1-Bring-Up-Code---MQTT]] | Publish readings to a compatible MQTT broker. |
+| [[ThingSpeak example|Basic-v1-Bring-Up-Code---ThingSpeak]] | Send readings to a ThingSpeak channel. |
+
+MQTT and ThingSpeak are separate examples for CWX. Each requires its own configuration and credentials.
+
+## Hardware references
+
+- [[BME280 sensor module|Sensor-Module-BME280]]
+- [[External DS18B20 temperature probe|External-DS18B20-Temperature-Sensor]]
+- [[Schematic 2212-202|Schematic-2212-202]] · [[Schematic 2204-106|Schematic-2204-106]]
+- [[Frequently asked questions|FAQ]]
+
+![CWX3 compact weather station kit](https://raw.githubusercontent.com/DitroniX/CWX-Compact-Weather-Station/main/Datasheets%20and%20Information/CWX3%20ESP32C3-1%20SDK%20Kit.jpg)

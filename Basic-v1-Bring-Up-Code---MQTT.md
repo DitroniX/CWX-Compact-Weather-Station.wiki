@@ -26,9 +26,9 @@ Our <a href="https://ditronix.net/shop/usb-2-0-to-uart-ttl-6-pin-3-3v-and-5v-pow
 
 &nbsp;
 
-<a href="https://ditronix.net/wp-content/uploads/2022/03/USB-to-UART-Rear-Annotated.jpg"><img class="wp-image-1666 size-large aligncenter" src="https://ditronix.net/wp-content/uploads/2022/03/USB-to-UART-Rear-Annotated-e1647680214635-1024x337.jpg" alt="" width="760" height="250" /></a>
 
-<img class="wp-image-1664 aligncenter" src="https://ditronix.net/wp-content/uploads/2022/03/UART-Control.png" alt="" width="375" height="375" />
+
+
 
 <strong>Code Summary</strong>
 
@@ -102,7 +102,7 @@ You will need to add sleep modes to this code in order to conserve power.
 
 <span style="color: #ff0000;">Note: DO NOT connect the battery during programming - as the battery is not isolated from the programming header 3V3.  Your CWX will totally flash and run from the UART, with no external power.</span>
 
-<a href="https://ditronix.net/wp-content/uploads/2022/03/CWX-12S-SDK-Programming-scaled.jpg"><img class="wp-image-1628 aligncenter" src="https://ditronix.net/wp-content/uploads/2022/03/CWX-12S-SDK-Programming-1024x754.jpg" alt="" width="506" height="373" /></a>
+
 
 &nbsp;
 

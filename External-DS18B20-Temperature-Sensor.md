@@ -1,6 +1,6 @@
 <strong>The CWX Boards, </strong>includes on-board digital temperature sensor, however it would be great to also add an external temperature sensor, such on a greenhouse or room.
 
-<img class="aligncenter wp-image-1826 " src="https://ditronix.net/wp-content/uploads/2022/03/CWX-1-IoT-STEM-SDK-1024x884.jpg" alt="" width="558" height="482" />
+
 
 Using the I2C connector and sharing the I2C bus, it is very easy to add one to test, or more, one-wire digital temperature sensors as they only require one data line (3V3 and GND) to communicate with <strong>CWX</strong>.
 
@@ -10,7 +10,7 @@ The I2C interface on the CWX SDK already has a 10K resistor fitted to 3V3, so al
  	<li><strong>Yellow</strong> = Data = <strong>SDA or GP16</strong></li>
  	<li><strong>Black</strong> = Ground = <strong>GND</strong></li>
 </ul>
-<img class="wp-image-1846 size-full aligncenter" src="https://ditronix.net/wp-content/uploads/2022/03/DS18S20-External-Probe-with-Connections.png" alt="" width="682" height="656" />
+
 
 <strong>Features of the DS18B20</strong>
 <ul>

@@ -4,9 +4,8 @@ In order to ease programming on the earlier CWX v1, a simple two transistor circ
 
 &nbsp;
 
-<img class="wp-image-1664 aligncenter" src="https://ditronix.net/wp-content/uploads/2023/07/UART-Control.png" alt="" width="326" height="325" />
 
-![](https://ditronix.net/wp-content/uploads/2023/07/USB-to-UART-Rear-Annotated.jpg)
+
 
 <strong>Note:</strong>
 
@@ -18,7 +17,6 @@ This UART Cable will also power the SDK board from the UARTs 3V3.  Some boards 
 <p style="text-align: left;"><strong>What is in the box</strong></p>
 Our <a href="https://ditronix.net/shop/usb-2-0-to-uart-ttl-6-pin-3-3v-and-5v-power/">UART programming cable kit</a>, includes the UART and a header cable.  This cable has two 6 pin headers.  You only need one 6 pin header connector, so the other should be cut off.  You could alternatively cut the cable in two and use it to make another cable assembly.
 
-![](https://ditronix.net/wp-content/uploads/2023/07/USB2-to-UART-TTL-6-Pin-with-Cable-scaled.jpg)
 
 &nbsp;
 
@@ -43,7 +41,7 @@ The below information shows the connections required.  Once the loom is created
 
 <strong>Cable Soldered into a complete loom</strong>
 
-<img class="aligncenter size-large wp-image-1918" src="https://ditronix.net/wp-content/uploads/2022/04/DX-UART-Cabled-1024x142.jpg" alt="" width="760" height="105" />
+
 
 &nbsp;
 
@@ -51,19 +49,16 @@ The below information shows the connections required.  Once the loom is created
 
 Note that this photo shows the 5V pin intact.  As we only need the 3V3, you maybe best (but optionally), cut this off to prevent accidental shorts.
 
-![](https://ditronix.net/wp-content/uploads/2023/07/DX-UART-Soldered-scaled-compress.jpg)
 
 For speed, glue from heat gun has been added to protect and strengthen the connections.
 
 If heat shrink available, then this would more ideal and make for a neater cable but either option is good in order to save accidental shorts and help protect the wires from breaking.
 
-![](https://ditronix.net/wp-content/uploads/2023/07/DX-UART-Glued-scaled.jpg)
 <strong>Marking the connector</strong>
 
 To make it easier, and safer, to help remember which way the connector is plugged into the developer interface, it would be ideal to mark the cable to indicate the 3V3 positive or ground end.
 
 <strong>Completed UART Cable Loom</strong>
 
-![](https://ditronix.net/wp-content/uploads/2023/07/DX-UART-Cable-Complete-scaled.jpg)
 
 &nbsp;

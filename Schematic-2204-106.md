@@ -1,1 +1,1 @@
-![](https://ditronix.net/wp-content/uploads/2022/04/CWX-1-SDK-2204-106-Schematic.png)
+![](https://raw.githubusercontent.com/DitroniX/CWX-Compact-Weather-Station/main/Datasheets%20and%20Information/CWX-1%20SDK%202204-106%20Schematic.png)
