@@ -33,3 +33,7 @@ To be added
 <strong>Example Output </strong>
 
 Temperature for external DS18B20 Sensor: 0 23.81°C
+
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/CWX-Compact-Weather-Station/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.

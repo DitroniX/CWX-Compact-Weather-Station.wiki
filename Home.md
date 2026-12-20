@@ -32,3 +32,7 @@ MQTT and ThingSpeak are separate examples for CWX. Each requires its own configu
 - [[Frequently asked questions|FAQ]]
 
 ![CWX3 compact weather station kit](https://raw.githubusercontent.com/DitroniX/CWX-Compact-Weather-Station/main/Datasheets%20and%20Information/CWX3%20ESP32C3-1%20SDK%20Kit.jpg)
+
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/CWX-Compact-Weather-Station/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.

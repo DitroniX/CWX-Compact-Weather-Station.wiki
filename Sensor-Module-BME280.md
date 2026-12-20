@@ -73,3 +73,7 @@ Both of these measurements are to be checked. Feedback welcomed.
 Other <a href="https://lastminuteengineers.com/bme280-arduino-tutorial/" target="_blank" rel="noopener">external reading</a> which may be of interest.
 
 &nbsp;
+
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/CWX-Compact-Weather-Station/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
