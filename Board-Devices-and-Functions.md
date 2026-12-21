@@ -35,7 +35,7 @@ The fitted components, selected jumpers, and board revision determine the availa
 
 ## Interface and component references
 
-- [CWX3 ESP32‐C3 Pin Mapping](https://github.com/DitroniX/CWX-Compact-Weather-Station/wiki/CWX3-ESP32%E2%80%90C3-Pin-Mapping)
+- [CWX3 ESP32‐C3 Pin Mapping](https://github.com/DitroniX/CWX-Compact-Weather-Station/wiki/CWX3-ESP32-C3-Pin-Mapping)
 - [External DS18B20 Temperature Sensor](https://github.com/DitroniX/CWX-Compact-Weather-Station/wiki/External-DS18B20-Temperature-Sensor)
 - [Schematic 2204 106](https://github.com/DitroniX/CWX-Compact-Weather-Station/wiki/Schematic-2204-106)
 - [Schematic 2212 202](https://github.com/DitroniX/CWX-Compact-Weather-Station/wiki/Schematic-2212-202)

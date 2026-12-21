@@ -11,7 +11,7 @@ CWX is a compact environmental sensing board for workshops, greenhouses and conn
 ## Start here
 
 1. Identify your board revision. See the [[CWX3 specification|Specification-v3]], [[CWX2 specification|Specification-v2]] or [[CWX1 specification|Specification-v1]].
-2. For CWX3, check the [[ESP32-C3 pin mapping|CWX3-ESP32‐C3-Pin-Mapping]] and the schematic for your revision before connecting accessories.
+2. For CWX3, check the [[ESP32-C3 pin mapping|CWX3-ESP32-C3-Pin-Mapping]] and the schematic for your revision before connecting accessories.
 3. Start with the [[basic sensor test|Basic-v1-Bring-Up-Test-Code]]. Confirm readings locally before setting up telemetry. Check the example against your board revision.
 
 ## Firmware examples
