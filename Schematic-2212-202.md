@@ -1,17 +1,5 @@
 # CWX Compact Weather Station schematic diagrams
 
-<!-- schematic-pdf-table:start -->
-## Schematic PDF downloads
-
-The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
-
-A schematic PDF is not currently available for these revisions.
-
-| Board revision | Colour PDF | BK (black) PDF |
-| --- | --- | --- |
-| 2212-202 | Not Available | Not Available |
-<!-- schematic-pdf-table:end -->
-
 <!-- board-diagram:start -->
 ## Graphical board overview
 
@@ -23,6 +11,18 @@ A schematic PDF is not currently available for these revisions.
 
 Open a diagram in a new tab. The browser fits it to the window; click the image there to zoom to 100%. The diagram page also provides vector artwork and the device and interface overview.
 <!-- board-diagram:end -->
+
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+A schematic PDF is not currently available for these revisions.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| 2212-202 | Not Available | Not Available |
+<!-- schematic-pdf-table:end -->
 
 ## Related board reference
 
