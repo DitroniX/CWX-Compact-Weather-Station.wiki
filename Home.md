@@ -1,12 +1,30 @@
 # CWX Compact Weather Station
 
-CWX is a compact environmental sensing board for workshops, greenhouses and connected projects. The current CWX3 uses an ESP32-C3 with a BME280 for temperature, humidity and pressure, and an SFH2440 ambient-light sensor.
+<!-- ditronix-project-overview -->
+CWX combines environmental sensing and an ESP32-C3 for compact weather and home-automation monitoring.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Code docs](https://docs.ditronix.net/code/CWX-Compact-Weather-Station/) · [FAQ](https://docs.ditronix.net/projects/cwx/FAQ) · [Board devices](https://docs.ditronix.net/projects/cwx/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/cwx/Updates) · [Discussions](https://github.com/DitroniX/CWX-Compact-Weather-Station/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Measurements | BME280 temperature, humidity and barometric pressure. |
+| Additional sensing | Ambient light sensing and a OneWire interface. |
+| Controller | ESP32-C3 with Wi-Fi and Bluetooth. |
+| Power | CR123 battery or external DC, as documented for the board revision. |
+| Expansion | I²C display and peripheral connections. |
+<!-- /ditronix-project-at-a-glance -->
+
+CWX is a compact environmental sensing board for workshops, greenhouses and connected projects. The current CWX3 uses an ESP32-C3 with a BME280 for temperature, humidity and pressure, and an SFH2440 ambient-light sensor.
+
+
 
 ![CWX3 compact weather station board](https://raw.githubusercontent.com/DitroniX/CWX-Compact-Weather-Station/main/Datasheets%20and%20Information/CWX3%20ESP32C3-1%20SDK%20Board.jpg)
 
